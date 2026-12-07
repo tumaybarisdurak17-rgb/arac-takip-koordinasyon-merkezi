@@ -45,7 +45,7 @@ Dördüncü promptta Copilot'tan `Data/` klasörünü `.gitignore` dosyasına ek
 ## Sunum ve demo
 
 - Sunum (PDF): [docs/sunum.pdf](docs/sunum.pdf)
-- Demo videosu: [VİDEO BAĞLANTISI EKLENECEK]
+- Demo videosu: https://youtu.be/lYwpTSS1Ml4
 
 ## Güvenlik notu
 
